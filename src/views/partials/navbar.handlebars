@@ -21,10 +21,16 @@
           <a class="nav-link" href="/catalogo">Catalogo</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="/carrito">
+          <button
+            class="nav-link btn btn-link p-0 nav-cart-trigger"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#cartOffcanvas"
+            aria-controls="cartOffcanvas"
+          >
             Carrito
             <span class="badge rounded-pill text-bg-dark ms-1" data-cart-count>0</span>
-          </a>
+          </button>
         </li>
         <li class="nav-item auth-anon-only">
           <a class="btn btn-outline-dark btn-sm px-3" href="/login">Ingresar</a>

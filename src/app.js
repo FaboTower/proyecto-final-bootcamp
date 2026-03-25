@@ -20,6 +20,9 @@ app.engine(
     layoutsDir: path.join(__dirname, 'views/layouts'),
     partialsDir: path.join(__dirname, 'views/partials'),
     helpers: {
+      assetVersion() {
+        return '20260325-frontend-1';
+      },
       eq(left, right) {
         return left === right;
       },
