@@ -1,0 +1,63 @@
+<section class="page-hero compact">
+  <div class="container py-5">
+    <span class="eyebrow">Catalogo</span>
+    <h1 class="mb-2">Explora productos con filtros reales</h1>
+    <p class="text-body-secondary mb-0">
+      Usa busqueda por texto, categoria, marca y ordenamiento para practicar UI conectada a API.
+    </p>
+  </div>
+</section>
+
+<section class="section-shell pt-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <aside class="filter-card">
+          <h2 class="h5 mb-3">Filtros</h2>
+          <form id="catalogFilters" class="d-grid gap-3">
+            <div>
+              <label class="form-label" for="searchInput">Busqueda</label>
+              <input id="searchInput" name="search" class="form-control" placeholder="Ej: zapatilla, mochila..." />
+            </div>
+            <div>
+              <label class="form-label" for="categorySelect">Categoria</label>
+              <select id="categorySelect" name="categoryId" class="form-select">
+                <option value="">Todas</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="brandSelect">Marca</label>
+              <select id="brandSelect" name="brandId" class="form-select">
+                <option value="">Todas</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="sortSelect">Ordenar por</label>
+              <select id="sortSelect" name="sort" class="form-select">
+                <option value="newest">Mas recientes</option>
+                <option value="featured">Destacados</option>
+                <option value="price_asc">Precio menor</option>
+                <option value="price_desc">Precio mayor</option>
+                <option value="name_asc">Nombre A-Z</option>
+              </select>
+            </div>
+            <button class="btn btn-accent" type="submit">Aplicar filtros</button>
+          </form>
+        </aside>
+      </div>
+      <div class="col-lg-9">
+        <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-3">
+          <div>
+            <h2 class="h4 mb-1">Resultados</h2>
+            <p class="text-body-secondary mb-0" id="catalogMeta">Cargando productos...</p>
+          </div>
+          <a href="/carrito" class="btn btn-outline-dark">Ver carrito</a>
+        </div>
+        <div class="row g-4" id="catalogGrid"></div>
+        <div class="d-flex justify-content-center mt-4">
+          <button id="loadMoreButton" class="btn btn-outline-dark d-none" type="button">Cargar mas</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

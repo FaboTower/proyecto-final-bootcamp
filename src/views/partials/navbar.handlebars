@@ -1,0 +1,52 @@
+<nav class="navbar navbar-expand-lg sticky-top navbar-glass">
+  <div class="container py-2">
+    <a class="navbar-brand brand-mark" href="/">Orbit Market</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#mainNavbar"
+      aria-controls="mainNavbar"
+      aria-expanded="false"
+      aria-label="Abrir navegacion"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item">
+          <a class="nav-link {{#if (eq currentPath "/")}}active{{/if}}" href="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/catalogo">Catalogo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/carrito">
+            Carrito
+            <span class="badge rounded-pill text-bg-dark ms-1" data-cart-count>0</span>
+          </a>
+        </li>
+        <li class="nav-item auth-anon-only">
+          <a class="btn btn-outline-dark btn-sm px-3" href="/login">Ingresar</a>
+        </li>
+        <li class="nav-item auth-anon-only">
+          <a class="btn btn-accent btn-sm px-3" href="/registro">Crear cuenta</a>
+        </li>
+        <li class="nav-item dropdown auth-user-only d-none">
+          <button
+            class="btn btn-outline-dark btn-sm dropdown-toggle"
+            data-bs-toggle="dropdown"
+            type="button"
+          >
+            Mi cuenta
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><span class="dropdown-item-text small text-body-secondary" data-auth-email>Sin sesion</span></li>
+            <li><hr class="dropdown-divider" /></li>
+            <li><button class="dropdown-item" type="button" data-action="logout">Cerrar sesion</button></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
